@@ -95,9 +95,9 @@ projeto/
 │ ├── layout_min_turbinas.png
 │ └── layout_joelho.png
 └── tests/
-├── test_fisica.py # Validação da física (1 turbina, 2 alinhadas, etc.)
-├── test_de.py # Operadores do DE
-└── test_multiobjetivo.py # Dominância, NDS, crowding, seleção
+ ├── test_fisica.py
+ ├── test_de.py
+ └── test_multiobjetivo.py
 ```
 
 ### Dependências entre módulos
