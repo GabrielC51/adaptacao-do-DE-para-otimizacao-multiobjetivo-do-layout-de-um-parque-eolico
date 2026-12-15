@@ -1,0 +1,35 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+ENV/
+
+# ---- Ambiente / IDE ----
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---- Testes ----
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ---- Saídas do projeto ----
+output/
+
+# ---- Logs e temporários ----
+*.log
+*.tmp
